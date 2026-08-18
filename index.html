@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNA - Boutique de Moda</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f8f6;
+            color: #111111;
+        }
+
+        /* Encabezado / Branding */
+        header {
+            background-color: #111111;
+            color: #ffffff;
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 3px solid #c5a059;
+        }
+
+        header h1 {
+            font-family: 'Georgia', serif;
+            letter-spacing: 4px;
+            font-size: 2.8rem;
+            margin: 0;
+        }
+
+        header p {
+            color: #c5a059;
+            font-size: 0.95rem;
+            letter-spacing: 2px;
+            margin-top: 8px;
+            font-weight: bold;
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Georgia', serif;
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: #111111;
+        }
+
+        /* Cuadrícula de Productos (Camisas) */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        /* Tarjeta de Producto */
+        .product-card {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 4px;
+            background-color: #f0f0f0;
+        }
+
+        .product-title {
+            font-family: 'Georgia', serif;
+            font-size: 1.2rem;
+            margin: 15px 0 8px 0;
+            color: #111111;
+        }
+
+        .product-sizes {
+            font-size: 0.9rem;
+            color: #666666;
+            margin-bottom: 12px;
+        }
+
+        .product-sizes strong {
+            color: #c5a059;
+        }
+
+        .product-price {
+            font-family: 'Georgia', serif;
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #111111;
+            margin-bottom: 15px;
+        }
+
+        /* Botón de Pedido por WhatsApp */
+        .btn-whatsapp {
+            display: inline-block;
+            width: 100%;
+            background-color: #111111;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 0;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            border: 1px solid #111111;
+            transition: all 0.3s ease;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #c5a059;
+            border-color: #c5a059;
+            color: #ffffff;
+        }
+
+        /* Pie de Página / Políticas */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #ffffff;
+            border-top: 1px solid #e0e0e0;
+            margin-top: 60px;
+            color: #666666;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado de la Marca -->
+    <header>
+        <h1>L U N A</h1>
+        <p>BOUTIQUE DE MODA</p>
+    </header>
+
+    <!-- Catálogo de Camisas -->
+    <div class="container">
+        <h2 class="section-title">Colección de Camisas</h2>
+
+        <div class="product-grid">
+
+            <!-- Camisa 1 -->
+            <div class="product-card">
+                <!-- Reemplaza la URL de src con la foto de tu camisa -->
+                <img src="https://via.placeholder.com/300x400?text=Camisa+1" alt="Camisa 1" class="product-image">
+                <h3 class="product-title">Camisa #1</h3>
+                <p class="product-sizes">Tallas: <strong>XS | S | M | L | XL</strong></p>
+                <div class="product-price">$450.00 MXN</div>
+                <a href="https://wa.me/520000000000?text=Hola,%20me%20interesa%20la%20Camisa%201" target="_blank" class="btn-whatsapp">Pedir por WhatsApp</a>
+            </div>
+
+            <!-- Camisa 2 -->
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x400?text=Camisa+2" alt="Camisa 2" class="product-image">
+                <h3 class="product-title">Camisa #2</h3>
+                <p class="product-sizes">Tallas: <strong>S | M | L</strong></p>
+                <div class="product-price">$490.00 MXN</div>
+                <a href="https://wa.me/520000000000?text=Hola,%20me%20interesa%20la%20Camisa%202" target="_blank" class="btn-whatsapp">Pedir por WhatsApp</a>
+            </div>
+
+            <!-- Camisa 3 -->
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x400?text=Camisa+3" alt="Camisa 3" class="product-image">
+                <h3 class="product-title">Camisa #3</h3>
+                <p class="product-sizes">Tallas: <strong>XS | S | M | L</strong></p>
+                <div class="product-price">$520.00 MXN</div>
+                <a href="https://wa.me/520000000000?text=Hola,%20me%20interesa%20la%20Camisa%203" target="_blank" class="btn-whatsapp">Pedir por WhatsApp</a>
+            </div>
+            
+            <!-- Camisa 4 -->
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x400?text=Camisa+4" alt="Camisa 4" class="product-image">
+                <h3 class="product-title">Camisa #4</h3>
+                <p class="product-sizes">Tallas: <strong>XS | S | M | L</strong></p>
+                <div class="product-price">$520.00 MXN</div>
+                <a href="https://wa.me/527531079110?text=Hola,%20me%20interesa%20la%20Camisa%203" target="_blank" class="btn-whatsapp">Pedir por WhatsApp</a>
+            </div>
+
+            <!-- Camisa 5 -->
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x400?text=Camisa+5" alt="Camisa 5" class="product-image">
+                <h3 class="product-title">Camisa #5</h3>
+                <p class="product-sizes">Tallas: <strong>XS | S | M | L</strong></p>
+                <div class="product-price">$520.00 MXN</div>
+                <a href="https://wa.me/527531079110?text=Hola,%20me%20interesa%20la%20Camisa%203" target="_blank" class="btn-whatsapp">Pedir por WhatsApp</a>
+            </div>
+
+            <!-- Camisa 6 -->
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x400?text=Camisa+6" alt="Camisa 6" class="product-image">
+                <h3 class="product-title">Camisa #6</h3>
+                <p class="product-sizes">Tallas: <strong>XS | S | M | L</strong></p>
+                <div class="product-price">$520.00 MXN</div>
+                <a href="https://wa.me/527531079110?text=Hola,%20me%20interesa%20la%20Camisa%203" target="_blank" class="btn-whatsapp">Pedir por WhatsApp</a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Pie de Página -->
+    <footer>
+        <p><strong>LUNA Boutique de Moda</strong></p>
+        <p>Entregas personales</p>
+        <p>Instagram: @luna.boutique | WhatsApp: 7531079110 | Tiktok: @luna.boutique</p>
+    </footer>
+
+</body>
+</html>
